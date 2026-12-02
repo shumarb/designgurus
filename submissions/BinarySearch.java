@@ -1,6 +1,6 @@
 // Question: https://www.designgurus.io/course-play/grokking-recursion/doc/9-binary-search
 
-public class Solution {
+public class BinarySearch {
     private static boolean binarySearch(int[] nums, int left, int right, int target) {
         if (left > right) {
             return false;

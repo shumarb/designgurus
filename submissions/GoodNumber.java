@@ -3,7 +3,7 @@
 import java.util.Arrays;
 import java.util.List;
 
-public class Solution {
+public class GoodNumber {
     private static boolean isGoodNumber(int index, String arg) {
         if (index == arg.length()) {
             return true;

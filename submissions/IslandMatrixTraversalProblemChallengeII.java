@@ -2,7 +2,7 @@
 
 import java.util.*;
 
-class IslandMatrixTraversalProblemChallengeTwo {
+class IslandMatrixTraversalProblemChallengeII {
     private int[][] matrix;
     private int m;
     private int n;

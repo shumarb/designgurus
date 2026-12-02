@@ -3,7 +3,7 @@
 import java.util.Arrays;
 import java.util.PriorityQueue;
 
-public class MeetingRoomsTwo {
+public class MeetingRoomsII {
     public int minMeetingRooms(int[][] intervals) {
         if (intervals.length == 0) {
             return 0;
